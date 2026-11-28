@@ -1,0 +1,6 @@
+{
+  "name": "Catacombs - 3D Roguelite Dungeon Crawler",
+  "description": "An atmospheric 3D dungeon crawler roguelite set in an infinitely expanding abandoned maze. Play as a ravenous botfly larva seeking its parents, devouring fallen souls and crafting bone robot exosuits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
